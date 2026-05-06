@@ -1,0 +1,96 @@
+
+*{
+    margin: 0;
+    padding:0;
+}
+/* ----------Parte 1---------------- */
+/* .containerPai{
+    background-color: #8a8080;
+    color:white;
+    font-size: 40px;
+    height: 100vh;
+    margin: 40px;
+}
+
+.div1{
+    background-color: red;
+    position: relative;
+    left: 40px;
+    top: 40px;
+    z-index: 2;
+}
+
+.div2{
+    background-color: rgb(34, 172, 92);
+    position: relative;
+    z-index: 1;
+}
+
+.div3{
+    background-color: rgb(38, 0, 255);
+    position: relative;
+    right: 350px;
+    z-index: 4;
+}
+
+
+.divInlineBlock {
+    display: inline-block;
+    width: 30%;
+    height: 200px;
+    border-radius: 20px;
+} */
+
+/* ----------Parte 2---------------- */
+
+.containerPai{
+    background-color: #8a8080;
+    color:white;
+    font-size: 40px;
+    position: relative;
+}
+
+.div1{
+    background-color: red;
+    position: absolute;
+    /* display: inline-block; */
+    z-index: 5;
+    top: 5;
+    right: 0;
+    left:50%;
+    transform: translateX(-50%);
+}
+
+.div2{
+    background-color: rgb(34, 172, 92);
+    position: relative;
+    z-index: 3;
+}
+
+.div3{
+    background-color: rgb(38, 0, 255);
+    position: relative;
+    z-index: 4;
+}
+
+
+.divInlineBlock {
+    display: inline-block;
+    width: 30%;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.whatsapp{
+    width: 180px;
+    /* position: fixed; */
+    position: sticky;
+    top:0;
+    right: 20px;
+
+}
+
+.segundoContainer{
+    background-color: blueviolet;
+    font-size: 40px;
+}

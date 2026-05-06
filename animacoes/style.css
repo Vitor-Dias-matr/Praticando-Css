@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container-pai {
+    height: 100vh;
+    background-color: #dedede;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-filho {
+    background-color: blue;
+    width: 300px;
+    height: 300px;
+    color: white;
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: rotacionar;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    /* animation-fill-mode: forwards; forwards usado para quando a animação terminar não voltar para o padrao original 
+    como terminou a animação vai permanecer  */
+
+}
+
+
+@keyframes rotacionar {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+        background-color: red;
+    }
+}
+
+.container-filho:hover {
+    animation-play-state: paused;
+}

@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container-pai{
+width: 100%;
+height: 100vh;
+background-color: #dedede;
+color: white;
+}
+
+.container-flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container1{
+    width: 50%;
+    height: 300px;
+    background-color: blue;
+    border-radius: 20px;
+    transition: all 0.5s ease-in;
+
+}
+
+.container1:hover{
+    width: 70%;
+    height: 300px;
+    background-color: rgb(235, 21, 181);
+    transform: translate(50px,-50px)
+    rotate(300deg) scale(1);
+
+}

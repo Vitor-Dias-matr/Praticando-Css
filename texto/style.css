@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+}
+
+div {
+    padding: 30px;
+    background-color: #eee;
+}
+
+h2{
+    padding: 30px 0px;
+    text-align: center;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.562);
+}
+
+
+p{
+    text-align: justify;
+    hyphens: auto;
+    padding-bottom:32px;
+    font-size: 16px;
+    line-height: 22px;
+    word-spacing: 2px;
+    text-indent: 5px;
+}
+
+a{
+    text-decoration: none;
+}
+
+h1{
+    /* text-decoration: line-through; */
+    text-decoration: overline;
+}
+
+button{
+    /* text-transform: capitalize; */
+    text-transform: uppercase;
+    letter-spacing: 1px; 
+    padding: 14px 32px;
+    border-radius: 20px;
+    cursor: pointer;
+}

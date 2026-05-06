@@ -1,0 +1,41 @@
+/* display: block;
+o display: block; vem por padrão, e com qubra de linha 
+
+tag <a></a> nao tem display block por padrão
+*/
+
+header{
+    background-color: rgb(139, 146, 153);
+    width: 50%;
+}
+
+h1{
+    border: 2px solid red;
+    
+}
+
+h2{
+    border: 2px solid red;
+    
+}
+
+/* display: inline; é padrão da tag a  */
+a{
+    display: inline;
+    border: 2px solid blue;
+}
+
+li{
+    border: 2px solid red;
+    display: inline-block;
+    width:100px;
+    height: 100px;
+    background-color: aquamarine;
+
+}
+
+.segundoBotao{
+    /* display: none; */
+    /* opacity: 0.5; */
+    visibility: hidden;
+}

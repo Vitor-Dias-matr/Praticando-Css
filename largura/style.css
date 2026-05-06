@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+}
+
+/* 
+h1,h2{
+    padding: 20px;
+    margin: 20px;
+}
+
+h2{
+    background-color: red;
+    color: white;
+    width: 200px;
+} */
+
+
+div{
+    background-color: rgb(199, 194, 194);
+    max-width: 90%;
+    height: 100vh;
+    width: 1330px;
+    margin: auto;   
+}
