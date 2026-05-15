@@ -1,0 +1,6 @@
+- Praticando css
+- Estilos
+- cores
+- animações
+- transições
+- responsividade 
